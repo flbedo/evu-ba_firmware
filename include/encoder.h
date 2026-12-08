@@ -3,16 +3,14 @@
 #include <cstdint>
 
 class Encoder {
-    private:
-    int32_t rawPosition_;
-    float calibrationFactor_;
-    float lastVelocity_;
-
 public:
     Encoder();
+
+    void init(int pinA, int pinB, int pinZ = -1);
     
-    void init();
-    float readPosition();
-    float readVelocity();
-    void reset();
+    int32_t getRawPosition();
+    void resetPosition();
+    float getVelocity();
+private:
+    int32_t position;
 };
