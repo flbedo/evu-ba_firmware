@@ -1,12 +1,15 @@
 #pragma once
+#include "board-pin.h"
+#include "bmcu_gpio.h"
 
 class LimitSwitch {
 public:
     LimitSwitch();
 
-    void init(int pin);
+    void init(BoardPin pin);
     bool isTriggered();
 
 private:
-    int pin;
+    BoardPin pin_;
+    GPIO_TypeDef* port_ = nullptr;
 };

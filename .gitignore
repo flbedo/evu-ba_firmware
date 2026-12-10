@@ -31,3 +31,5 @@ __pycache__/
 *.py[cod]
 venv/
 .venv/
+
+mcu-sdk-linux_2.4.0_20261006
